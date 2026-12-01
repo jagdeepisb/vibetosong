@@ -84,7 +84,7 @@ Fictional input and illustrative results, not client work or completed recording
 
 **Input:** “I shut the shop at eight / I still have work to do.”
 
-**Illustrative result:** Exact: “I still have orders due.” Near: “I still have one more thing to do.” Unrhymed: “The bread is cooling on the rack.” Choose unrhymed if bread is the essential image.
+**Illustrative result:** Exact rhyme with “eight”: “I close the till but work till late.” Near rhyme sharing the long vowel but not the final consonant: “I stack the chairs and choose to stay.” Unrhymed: “The bread is cooling on the rack.” The exact line repeats the closing action; the near rhyme introduces chairs not mentioned in the source; the unrhymed image is stronger only if the setting really includes bread. Check meaning and pronunciation before selecting.
 
 ## Find a title that belongs to the lyric
 
