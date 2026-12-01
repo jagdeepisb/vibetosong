@@ -4,7 +4,7 @@ These are **original, fictional creative studies**, not customer commissions, cl
 
 Each study has the same arc: brief, creative constraints, competing approaches, selected direction, original lyric or cue, revision, and delivery questions. A short extract is appropriate for a page card; the complete reasoning belongs here.
 
-## 1. The blue bicycle
+## 1. The green bicycle
 
 **Context:** A fictional family wants a private song about care shown through an annual ritual. A caretaker oils the bell on an old green bicycle every spring. The rider has moved away. The song should not invent why they moved.
 

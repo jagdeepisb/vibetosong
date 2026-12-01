@@ -74,7 +74,7 @@ No BPM, key or duration is promised without a performance.
 - The final chorus should not claim the rider returns.
 - "I don't know when" could imply certainty that the rider *will* ride again. Revise the final chorus to "You might not ride this road again" if that uncertainty matches the client's intent.
 
-**Final result:** The full illustrative lyric and discussion of alternatives appear in [The blue bicycle](studio-demonstrations.md#1-the-blue-bicycle).
+**Final result:** The full illustrative lyric and discussion of alternatives appear in [The green bicycle](studio-demonstrations.md#1-the-green-bicycle).
 
 **What the writer carries away:** A grounded premise, chosen voice, drafted sections, a revision rationale, and a production-direction note. A real writer would then test singability with a melody and verify the facts with the subject.
 

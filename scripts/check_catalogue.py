@@ -48,7 +48,7 @@ for name in flagship:
     assert "Handoff" in body, (name, "needs a continuation option")
 
 studies = (ROOT / "examples/studio-demonstrations.md").read_text()
-for title in ("The blue bicycle", "The last train home", "Before the street wakes", "The empty stairwell"):
+for title in ("The green bicycle", "The last train home", "Before the street wakes", "The empty stairwell"):
     assert title in studies, title
 assert "not customer commissions" in studies.lower() or "not customer" in studies.lower()
 
