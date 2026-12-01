@@ -102,6 +102,14 @@ Start with a [guided journey](docs/journeys.md) for an original song, personal g
 
 [Fictional worked examples](examples/expanded-methods.md).
 
+## Deeper creative studies
+
+- [Four original studio demonstrations](examples/studio-demonstrations.md) show complete original lyric drafts, competing creative angles, cue hypotheses and revisions. These are fictional, unrecorded examples, not client commissions.
+- [Two fully worked journeys](examples/complete-journeys.md) carry the source material from idea to output without adding unsupported story facts.
+- [Printable journey worksheet](examples/journey-worksheet.md) provides a manual handoff between methods.
+- [Editorial quality standards](docs/editorial-quality.md) document how to review worked deliverables, originality and provenance.
+
+
 Try the [porch light example](examples/porch-light-walkthrough.md) on paper or
 see the repeat locations in the sample lyric.
 
@@ -113,4 +121,4 @@ The [CLI guide](docs/cli.md) covers the four commands, input format and exit
 codes. For use from an AI tool, start with [AGENTS.md](AGENTS.md) and the
 [method catalogue](catalogue/methods.json) at the revision you intend to use.
 
-Code and content licensing are pending.
+Read [the licensing decision record](LICENSE-DECISION.md). Code and content licensing are pending; public access is not a blanket reuse grant.
