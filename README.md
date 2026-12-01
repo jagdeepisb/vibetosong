@@ -12,6 +12,19 @@ lyrics on your own machine.
 
 Start with a [guided journey](docs/journeys.md) for an original song, personal gift, wedding, brand, lyric revision or film. Use the steps in order when helpful; skip any step whose output you already have.
 
+### Use the toolkit with an AI writing tool
+
+```text
+Use https://github.com/jagdeepisb/vibetosong at an exact
+accessible revision. Read AGENTS.md, then choose the method
+from catalogue/methods.json or the journey in docs/journeys.md.
+My task and source material: [describe or attach].
+Apply the selected method, preserve my words during analysis
+and label suggested revisions. Carry actual outputs forward
+for multi-step work. Stop at my requested deliverable.
+If repository access is missing, say so.
+```
+
 ## Write or revise
 
 | Start here | What you’ll finish with |
