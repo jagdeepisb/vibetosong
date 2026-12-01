@@ -26,6 +26,78 @@ lyrics on your own machine.
 | [Read for repetition](methods/read-for-repetition.md) | A record of repeats and what changes around them |
 | [Prepare a clean lyric sheet](methods/prepare-lyric-sheet.md) | A clean copy and a separate list of questions |
 
+
+## More methods
+
+### Discover an idea
+
+| Method | Result |
+| --- | --- |
+| [Find a song in an ordinary object](methods/find-an-everyday-song.md) | Three song angles and a selected opening image |
+| [Collect song seeds from a day](methods/collect-song-seeds.md) | Three premises and one next step |
+| [Choose one angle for a big subject](methods/choose-a-song-angle.md) | Three angles and a recommended perspective |
+| [Turn a phrase into a premise](methods/turn-a-phrase-into-premise.md) | Two premises and a recommended direction |
+| [Write a one-paragraph song brief](methods/write-a-creative-brief.md) | A brief and open questions |
+
+### Shape a story
+
+| Method | Result |
+| --- | --- |
+| [Choose the lyric’s point of view](methods/choose-point-of-view.md) | Three voice options and a selected opening |
+| [Show a feeling through action](methods/show-emotion-through-action.md) | Three actions and a two-line lyric |
+| [Find what is at stake](methods/find-the-story-stakes.md) | A stake statement and two lyric moments |
+| [Carry an image through a song](methods/build-an-image-thread.md) | Three related images and section placement |
+| [Compress a long story into a song](methods/compress-a-timeline.md) | Three anchor scenes and omitted events |
+
+### Draft lyrics
+
+| Method | Result |
+| --- | --- |
+| [Draft a chorus with a clear center](methods/draft-a-chorus.md) | Two chorus drafts and a recommendation |
+| [Write a second verse that adds something](methods/build-a-verse-contrast.md) | A second verse and a note on what changes |
+| [Write a bridge with a reason to exist](methods/write-a-bridge.md) | Two bridge concepts and a preferred draft |
+| [Find rhyme without forcing meaning](methods/find-natural-rhyme.md) | Three endings with rhyme trade-offs |
+| [Find a title that belongs to the lyric](methods/draft-a-title.md) | Five titles and a recommendation |
+| [Write contrasting voices for a duet](methods/write-a-duet.md) | Two solo passages and a shared refrain |
+
+### Musical direction
+
+| Method | Result |
+| --- | --- |
+| [Describe a sound palette](methods/describe-a-sound-palette.md) | A sound palette and exclusions |
+| [Plan tempo and energy](methods/plan-tempo-and-energy.md) | Two tempo-feel options and energy arc |
+| [Plan an arrangement by section](methods/plan-a-song-arrangement.md) | A section-by-section arrangement brief |
+| [Describe a vocal performance](methods/describe-vocal-delivery.md) | Two delivery options and a recommendation |
+| [Write a recording-direction brief](methods/write-a-production-brief.md) | A production brief and constraints |
+
+### Review a draft
+
+| Method | Result |
+| --- | --- |
+| [Check perspective across a lyric](methods/check-lyric-perspective.md) | A line-linked perspective audit and optional edit |
+| [Review a lyric for spoken phrasing](methods/read-a-lyric-aloud.md) | A phrasing review and two optional edits |
+| [Check for generic lyric phrases](methods/check-a-lyric-for-cliches.md) | Flagged phrases, alternatives and keep decisions |
+| [Check story continuity in lyrics](methods/check-story-continuity.md) | A continuity table and questions |
+
+### Write for brands
+
+| Method | Result |
+| --- | --- |
+| [Find a story in a product experience](methods/find-a-product-story.md) | Three creative angles and a scene |
+| [Write a short campaign hook](methods/write-a-short-jingle.md) | Two hooks and a timing note |
+| [Turn a founder decision into a song](methods/write-a-founder-story.md) | A story outline and refrain concept |
+| [Check claims in a brand lyric](methods/check-brand-claims-in-lyrics.md) | A claim register and safe revisions |
+
+### Score a scene
+
+| Method | Result |
+| --- | --- |
+| [Plan music around dialogue](methods/protect-dialogue-in-a-cue.md) | A cue map and two entrance options |
+| [Plan a short opening theme](methods/plan-an-opening-theme.md) | A theme concept, two starts and an ending |
+| [Map lyrics to visual story beats](methods/build-a-music-video-beat-map.md) | A lyric-linked beat map and shot constraints |
+
+[Fictional worked examples](examples/expanded-methods.md).
+
 Try the [porch light example](examples/porch-light-walkthrough.md) on paper or
 see the repeat locations in the sample lyric.
 

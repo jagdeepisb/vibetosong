@@ -6,12 +6,17 @@
       "id": "map-lyric-sections",
       "title": "Map the sections of a lyric",
       "summary": "Track what changes at each section and identify one transition to examine.",
-      "categories": ["structure", "revision"],
+      "categories": [
+        "structure",
+        "revision"
+      ],
       "input": "An existing lyric, with intended musical form if known.",
       "output": "A source-linked section map and an optional proposed change.",
       "method_path": "methods/map-lyric-sections.md",
       "example_path": "examples/porch-light-walkthrough.md",
-      "tool_ids": ["parse"],
+      "tool_ids": [
+        "parse"
+      ],
       "minimum_tool_version": "0.1.0",
       "fallback": "Number the lines and map the parts by hand."
     },
@@ -19,12 +24,17 @@
       "id": "read-for-repetition",
       "title": "Read for repetition",
       "summary": "Compare what the same line does in the passages where it returns.",
-      "categories": ["repetition", "revision"],
+      "categories": [
+        "repetition",
+        "revision"
+      ],
       "input": "A draft with the repeated sections written out.",
       "output": "A list of deliberate and questionable repeats and an optional alternative.",
       "method_path": "methods/read-for-repetition.md",
       "example_path": "examples/porch-light-walkthrough.md",
-      "tool_ids": ["repetition"],
+      "tool_ids": [
+        "repetition"
+      ],
       "minimum_tool_version": "0.1.0",
       "fallback": "Mark recurring lines and compare their surroundings by hand."
     },
@@ -32,12 +42,17 @@
       "id": "prepare-lyric-sheet",
       "title": "Prepare a clean lyric sheet",
       "summary": "Give collaborators a readable lyric sheet while preserving the author's words.",
-      "categories": ["formatting"],
+      "categories": [
+        "formatting"
+      ],
       "input": "An existing lyric and any approved section labels.",
       "output": "A plain lyric sheet and separate unresolved editorial questions.",
       "method_path": "methods/prepare-lyric-sheet.md",
       "example_path": "examples/porch-light-walkthrough.md",
-      "tool_ids": ["validate", "format"],
+      "tool_ids": [
+        "validate",
+        "format"
+      ],
       "minimum_tool_version": "0.1.0",
       "fallback": "Clean the spacing and check the result line by line against the source."
     },
@@ -114,6 +129,454 @@
       "example_path": "examples/creative-methods.md",
       "tool_ids": [],
       "fallback": "Write one version around an observation and one that keeps a word from the original."
+    },
+    {
+      "id": "find-an-everyday-song",
+      "title": "Find a song in an ordinary object",
+      "summary": "List a use, sound and association without adjectives.",
+      "categories": [
+        "ideation"
+      ],
+      "input": "An object, user and action",
+      "output": "Three song angles and a selected opening image",
+      "method_path": "methods/find-an-everyday-song.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "List a use, sound and association without adjectives. Turn these into a ritual, a change and a relationship; keep each tied to an action. Select the angle with enough tension for a verse. Do not invent personal history."
+    },
+    {
+      "id": "collect-song-seeds",
+      "title": "Collect song seeds from a day",
+      "summary": "List moments as actions, not moods.",
+      "categories": [
+        "ideation"
+      ],
+      "input": "Three moments from a day",
+      "output": "Three premises and one next step",
+      "method_path": "methods/collect-song-seeds.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "List moments as actions, not moods. For each, name a speaker, event and implied question. Select the one with a detail that can carry a refrain; ask for a missing fact if essential."
+    },
+    {
+      "id": "choose-a-song-angle",
+      "title": "Choose one angle for a big subject",
+      "summary": "Separate a broad subject from a single event.",
+      "categories": [
+        "ideation"
+      ],
+      "input": "A topic and possible viewpoints",
+      "output": "Three angles and a recommended perspective",
+      "method_path": "methods/choose-a-song-angle.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Separate a broad subject from a single event. Identify three plausible speakers and write a premise for each. Compare specificity and emotional range. Choose one and explain what is left out."
+    },
+    {
+      "id": "turn-a-phrase-into-premise",
+      "title": "Turn a phrase into a premise",
+      "summary": "Record the phrase exactly and where it was heard.",
+      "categories": [
+        "ideation"
+      ],
+      "input": "A phrase and why it matters",
+      "output": "Two premises and a recommended direction",
+      "method_path": "methods/turn-a-phrase-into-premise.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Record the phrase exactly and where it was heard. Try a literal use and a contrasting use in which its meaning changes; label invented situations. Choose the premise with a credible speaker and visible turn. State the refrain’s meaning."
+    },
+    {
+      "id": "write-a-creative-brief",
+      "title": "Write a one-paragraph song brief",
+      "summary": "Separate why the song is being made from where it will be heard.",
+      "categories": [
+        "ideation"
+      ],
+      "input": "Audience, occasion, use and one detail",
+      "output": "A brief and open questions",
+      "method_path": "methods/write-a-creative-brief.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Separate why the song is being made from where it will be heard. State the listener, one real detail, emotional destination and constraints in a paragraph. List unknowns that affect the deliverable. Do not fill them with assumptions."
+    },
+    {
+      "id": "choose-point-of-view",
+      "title": "Choose the lyric’s point of view",
+      "summary": "List who can plausibly know what happens.",
+      "categories": [
+        "story"
+      ],
+      "input": "A scene and participants",
+      "output": "Three voice options and a selected opening",
+      "method_path": "methods/choose-point-of-view.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "List who can plausibly know what happens. Write a two-line opening for two participants and an observer. Choose the voice with access to the central feeling and identify what they cannot know."
+    },
+    {
+      "id": "show-emotion-through-action",
+      "title": "Show a feeling through action",
+      "summary": "Name the feeling privately, then set aside its label.",
+      "categories": [
+        "story"
+      ],
+      "input": "An emotion and scene",
+      "output": "Three actions and a two-line lyric",
+      "method_path": "methods/show-emotion-through-action.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Name the feeling privately, then set aside its label. List credible actions the speaker could do without declaring the feeling. Select one and draft two lines; remove a line that merely explains the emotion."
+    },
+    {
+      "id": "find-the-story-stakes",
+      "title": "Find what is at stake",
+      "summary": "State what the speaker wants and what might happen if it is lost.",
+      "categories": [
+        "story"
+      ],
+      "input": "A decision or conflict",
+      "output": "A stake statement and two lyric moments",
+      "method_path": "methods/find-the-story-stakes.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "State what the speaker wants and what might happen if it is lost. Find an action before the decision and one after it; keep consequences proportional. Write a two-line moment for each side and identify what the listener needs to infer."
+    },
+    {
+      "id": "build-an-image-thread",
+      "title": "Carry an image through a song",
+      "summary": "Choose an object that can recur without changing into an unrelated metaphor.",
+      "categories": [
+        "story"
+      ],
+      "input": "One image and changing situation",
+      "output": "Three related images and section placement",
+      "method_path": "methods/build-an-image-thread.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Choose an object that can recur without changing into an unrelated metaphor. Describe it at the start, middle and end using observable details. Assign appearances to sections and explain how the meaning changes."
+    },
+    {
+      "id": "compress-a-timeline",
+      "title": "Compress a long story into a song",
+      "summary": "List events in order; mark what changes the situation.",
+      "categories": [
+        "story"
+      ],
+      "input": "A sequence of events",
+      "output": "Three anchor scenes and omitted events",
+      "method_path": "methods/compress-a-timeline.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "List events in order; mark what changes the situation. Select beginning, turn and outcome that can stand without every intermediate event. Assign a short image to each and identify omitted facts needed for accuracy."
+    },
+    {
+      "id": "draft-a-chorus",
+      "title": "Draft a chorus with a clear center",
+      "summary": "State the central thought in an ordinary sentence.",
+      "categories": [
+        "drafting"
+      ],
+      "input": "A premise and a phrase to repeat",
+      "output": "Two chorus drafts and a recommendation",
+      "method_path": "methods/draft-a-chorus.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "State the central thought in an ordinary sentence. Draft one chorus repeating the phrase and one delaying it to the final line. Read against the verse premise and select the one adding meaning rather than restating details."
+    },
+    {
+      "id": "build-a-verse-contrast",
+      "title": "Write a second verse that adds something",
+      "summary": "Summarize what the first verse already establishes.",
+      "categories": [
+        "drafting"
+      ],
+      "input": "First verse and chorus premise",
+      "output": "A second verse and a note on what changes",
+      "method_path": "methods/build-a-verse-contrast.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Summarize what the first verse already establishes. Choose a new time, action or consequence that deepens the chorus. Draft four lines and mark the genuinely new detail."
+    },
+    {
+      "id": "write-a-bridge",
+      "title": "Write a bridge with a reason to exist",
+      "summary": "Identify what the existing sections already say.",
+      "categories": [
+        "drafting"
+      ],
+      "input": "Verse and chorus drafts",
+      "output": "Two bridge concepts and a preferred draft",
+      "method_path": "methods/write-a-bridge.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Identify what the existing sections already say. Try changing perspective and admitting a complication; draft two lines for each. Choose the one changing how the next chorus is heard; omit bridge if neither does."
+    },
+    {
+      "id": "find-natural-rhyme",
+      "title": "Find rhyme without forcing meaning",
+      "summary": "Underline words carrying meaning; do not sacrifice them for rhyme.",
+      "categories": [
+        "drafting"
+      ],
+      "input": "Two lines and intended meaning",
+      "output": "Three endings with rhyme trade-offs",
+      "method_path": "methods/find-natural-rhyme.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Underline words carrying meaning; do not sacrifice them for rhyme. Try exact, near and unrhymed endings while preserving the scene. Read aloud and choose the natural option; state pronunciation assumptions if relevant."
+    },
+    {
+      "id": "draft-a-title",
+      "title": "Find a title that belongs to the lyric",
+      "summary": "Collect phrases, recurring objects and the central change.",
+      "categories": [
+        "drafting"
+      ],
+      "input": "A premise or draft",
+      "output": "Five titles and a recommendation",
+      "method_path": "methods/draft-a-title.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Collect phrases, recurring objects and the central change. Write five titles using literal, phrase-based and image-based approaches. Rank for specificity and connection to the lyric. Do not claim search or trademark clearance."
+    },
+    {
+      "id": "write-a-duet",
+      "title": "Write contrasting voices for a duet",
+      "summary": "State what each speaker knows, wants and cannot say for the other.",
+      "categories": [
+        "drafting"
+      ],
+      "input": "Two speakers and shared scene",
+      "output": "Two solo passages and a shared refrain",
+      "method_path": "methods/write-a-duet.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "State what each speaker knows, wants and cannot say for the other. Give each two lines with a distinct detail; keep the scene coherent. Draft a shared refrain both could plausibly sing; explain whether contrast or agreement is the point."
+    },
+    {
+      "id": "describe-a-sound-palette",
+      "title": "Describe a sound palette",
+      "summary": "Describe listening context and what the music must leave room for.",
+      "categories": [
+        "arrangement"
+      ],
+      "input": "Mood, scene and listening context",
+      "output": "A sound palette and exclusions",
+      "method_path": "methods/describe-a-sound-palette.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Describe listening context and what the music must leave room for. Choose vocal quality, instrument roles, rhythm and dynamics; explain each function without imitating a named artist. List exclusions; treat choices as proposals, not audio analysis."
+    },
+    {
+      "id": "plan-tempo-and-energy",
+      "title": "Plan tempo and energy",
+      "summary": "Identify physical pace, speech constraints and duration if known.",
+      "categories": [
+        "arrangement"
+      ],
+      "input": "Scene duration or listening use",
+      "output": "Two tempo-feel options and energy arc",
+      "method_path": "methods/plan-tempo-and-energy.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Identify physical pace, speech constraints and duration if known. Describe two tempo ranges or feels and where energy should rise or fall. Recommend one and specify what to test; do not claim exact synchronization."
+    },
+    {
+      "id": "plan-a-song-arrangement",
+      "title": "Plan an arrangement by section",
+      "summary": "List sections and the role each plays.",
+      "categories": [
+        "arrangement"
+      ],
+      "input": "Lyric structure and mood",
+      "output": "A section-by-section arrangement brief",
+      "method_path": "methods/plan-a-song-arrangement.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "List sections and the role each plays. Assign vocal texture, instrumental roles and energy to each; reserve one contrast. Check transitions and word intelligibility; identify what needs testing in audio."
+    },
+    {
+      "id": "describe-vocal-delivery",
+      "title": "Describe a vocal performance",
+      "summary": "Identify the words carrying meaning.",
+      "categories": [
+        "arrangement"
+      ],
+      "input": "Lyric excerpt and perspective",
+      "output": "Two delivery options and a recommendation",
+      "method_path": "methods/describe-vocal-delivery.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Identify the words carrying meaning. Propose two approaches using register, phrasing, breath and intensity, not a named singer. Choose one and flag pronunciation or melody questions."
+    },
+    {
+      "id": "write-a-production-brief",
+      "title": "Write a recording-direction brief",
+      "summary": "Record listener, duration if known, perspective and feel.",
+      "categories": [
+        "arrangement"
+      ],
+      "input": "Lyric, use and musical preferences",
+      "output": "A production brief and constraints",
+      "method_path": "methods/write-a-production-brief.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Record listener, duration if known, perspective and feel. Specify vocal approach, arrangement, instrumentation and exclusions; distinguish constraints from options. List checks for a first recording and unresolved decisions. Do not claim production is done."
+    },
+    {
+      "id": "check-lyric-perspective",
+      "title": "Check perspective across a lyric",
+      "summary": "Number lines and identify who speaks to whom.",
+      "categories": [
+        "revision"
+      ],
+      "input": "Existing lyric",
+      "output": "A line-linked perspective audit and optional edit",
+      "method_path": "methods/check-lyric-perspective.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Number lines and identify who speaks to whom. Flag unsupported pronoun, knowledge or address shifts; cite relevant lines. Distinguish deliberate changes from confusion and suggest an edit separately."
+    },
+    {
+      "id": "read-a-lyric-aloud",
+      "title": "Review a lyric for spoken phrasing",
+      "summary": "Read words for natural stress, breath and awkward clusters.",
+      "categories": [
+        "revision"
+      ],
+      "input": "Lyric and optional melody notes",
+      "output": "A phrasing review and two optional edits",
+      "method_path": "methods/read-a-lyric-aloud.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Read words for natural stress, breath and awkward clusters. Mark lines needing a singing test without claiming fit to an unheard melody. Suggest two concise alternatives and state any meaning change."
+    },
+    {
+      "id": "check-a-lyric-for-cliches",
+      "title": "Check for generic lyric phrases",
+      "summary": "Identify lines that could move unchanged into another song.",
+      "categories": [
+        "revision"
+      ],
+      "input": "Lyric and intended feeling",
+      "output": "Flagged phrases, alternatives and keep decisions",
+      "method_path": "methods/check-a-lyric-for-cliches.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Identify lines that could move unchanged into another song. Ask what the speaker notices or does; propose alternatives only with enough material. Keep a familiar phrase if it functions well. Preserve original wording alongside edits."
+    },
+    {
+      "id": "check-story-continuity",
+      "title": "Check story continuity in lyrics",
+      "summary": "Extract time, place, events and people with line numbers.",
+      "categories": [
+        "revision"
+      ],
+      "input": "Draft and optional facts",
+      "output": "A continuity table and questions",
+      "method_path": "methods/check-story-continuity.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Extract time, place, events and people with line numbers. Compare against other lines and supplied facts; separate contradiction from missing context. Ask about the highest-impact uncertainty and suggest corrections only when supported."
+    },
+    {
+      "id": "find-a-product-story",
+      "title": "Find a story in a product experience",
+      "summary": "Separate verified facts from unsupported claims. Describe a real use occasion.",
+      "categories": [
+        "brand"
+      ],
+      "input": "Product, verified attributes and use occasion",
+      "output": "Three creative angles and a scene",
+      "method_path": "methods/find-a-product-story.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Separate verified facts from unsupported claims. Describe a real use occasion. Find three observable actions or sensory moments carrying the message without a feature list. Select a scene and flag any claim requiring approval."
+    },
+    {
+      "id": "write-a-short-jingle",
+      "title": "Write a short campaign hook",
+      "summary": "Identify approved wording and the single idea to remember.",
+      "categories": [
+        "brand"
+      ],
+      "input": "Approved brand words, audience and duration",
+      "output": "Two hooks and a timing note",
+      "method_path": "methods/write-a-short-jingle.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Identify approved wording and the single idea to remember. Draft one hook with the name in the phrase and one leaving room for the name. Read at proposed pace; actual duration needs performance. Flag unverified claims."
+    },
+    {
+      "id": "write-a-founder-story",
+      "title": "Turn a founder decision into a song",
+      "summary": "List the actual decision, stakes and known result; mark missing facts.",
+      "categories": [
+        "brand"
+      ],
+      "input": "Verified decision, consequence and audience",
+      "output": "A story outline and refrain concept",
+      "method_path": "methods/write-a-founder-story.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "List the actual decision, stakes and known result; mark missing facts. Choose three scenes and one action in each, rather than a chronology of achievements. Draft a refrain tied to the decision; avoid invented adversity, metrics or testimonials."
+    },
+    {
+      "id": "check-brand-claims-in-lyrics",
+      "title": "Check claims in a brand lyric",
+      "summary": "Extract explicit and implied claims with lyric locations.",
+      "categories": [
+        "brand"
+      ],
+      "input": "Draft and approved facts",
+      "output": "A claim register and safe revisions",
+      "method_path": "methods/check-brand-claims-in-lyrics.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Extract explicit and implied claims with lyric locations. Mark supported, unsupported or subjective based on supplied evidence. Offer concrete non-claim alternatives and list what needs approval."
+    },
+    {
+      "id": "protect-dialogue-in-a-cue",
+      "title": "Plan music around dialogue",
+      "summary": "Mark speech and sound events that must remain intelligible.",
+      "categories": [
+        "scene"
+      ],
+      "input": "Scene beats and words to preserve",
+      "output": "A cue map and two entrance options",
+      "method_path": "methods/protect-dialogue-in-a-cue.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Mark speech and sound events that must remain intelligible. Propose first sound, first vocal and exit based on events or given timecodes; try a dialogue-free option. Explain how each protects words and what must be tested in the edit."
+    },
+    {
+      "id": "plan-an-opening-theme",
+      "title": "Plan a short opening theme",
+      "summary": "Identify what the viewer should recognize and what speech already covers.",
+      "categories": [
+        "scene"
+      ],
+      "input": "Show premise, audience and duration",
+      "output": "A theme concept, two starts and an ending",
+      "method_path": "methods/plan-an-opening-theme.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Identify what the viewer should recognize and what speech already covers. Propose one melodic and one rhythmic opening; locate title or spoken intro. Choose one and specify clean ending or loop; timing is a target, not a recording."
+    },
+    {
+      "id": "build-a-music-video-beat-map",
+      "title": "Map lyrics to visual story beats",
+      "summary": "Identify the visual premise and sections of supplied lyric.",
+      "categories": [
+        "scene"
+      ],
+      "input": "Lyric and visual concept",
+      "output": "A lyric-linked beat map and shot constraints",
+      "method_path": "methods/build-a-music-video-beat-map.md",
+      "example_path": "examples/expanded-methods.md",
+      "tool_ids": [],
+      "fallback": "Identify the visual premise and sections of supplied lyric. Assign each section an action that advances the story rather than literally illustrating each line. Flag repeated images, transitions and shots needing permission or production testing."
     }
   ]
 }
