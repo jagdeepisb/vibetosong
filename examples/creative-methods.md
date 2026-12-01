@@ -4,8 +4,9 @@ These are short, fictional examples. The methods can be followed by hand.
 
 ## Draft from a scene
 
-**Input:** A parent leaves a second mug beside the kettle at midnight.
-The speaker heard the kettle click after letting themselves in.
+**Input:** The speaker comes home at half past twelve, puts a coat on the
+chair and hears the kettle click. Their parent puts out a second mug and
+moves a book to make room at the table.
 
 **Verse:**
 
@@ -34,8 +35,20 @@ feeling of someone noticing their work.
 **Input:** A speaker finds a ticket and assumes a loved one is leaving for
 good. They turn it over and find the return date.
 
-**Before:** The speaker folds the ticket and sets it by the keys.
-**After:** They circle the date and put the kettle on for two.
+**Before**
+
+```text
+I folded your ticket in half
+And left it there with the keys.
+```
+
+**After**
+
+```text
+I circled Sunday on the back
+And got the second mug down.
+```
+
 **Possible turn:** The other side said Sunday.
 
 If the second verse already shows the return date, test the verses without
@@ -57,7 +70,7 @@ the cut if the transition needs to carry straight into the credits.
 when they come through the door.
 
 - “I still look for your shoes by the door.”
-- “Move the mat and your shoe marks come back.”
+- “I can’t stop checking for your shoes.”
 
 Try the first as a conversational line. Check if the neighboring lines
 already mention the doorway before committing to it.
