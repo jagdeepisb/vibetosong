@@ -8,13 +8,21 @@ website maintains its own customer exercises and commission brief.
 
 | To do | Method | What you leave with |
 | --- | --- | --- |
+| Start from a single memory | [Draft from a scene](methods/draft-from-a-scene.md) | Four lines and a possible chorus line |
+| Try two voices for the same listener | [Compare hooks for one listener](methods/compare-hooks-for-one-listener.md) | Two hooks and a recommendation |
+| Show what changes in a story | [Build a lyric turn](methods/build-a-lyric-turn.md) | Two short verses and a possible turn line |
+| Decide where a cue should enter | [Place music in a scene](methods/place-music-in-a-scene.md) | A cue note and a proposed entry |
+| Revise one line while keeping the voice | [Revise a specific line](methods/revise-a-specific-line.md) | Two alternatives and a recommendation |
 | Clarify the job of each section | [Map the sections of a lyric](methods/map-lyric-sections.md) | A source-linked section map and one possible change |
 | Decide whether a repeat earns its place | [Read for repetition](methods/read-for-repetition.md) | A list of deliberate and questionable repeats |
 | Make an existing draft easier to hand off | [Prepare a clean lyric sheet](methods/prepare-lyric-sheet.md) | A clean lyric sheet and a separate list of editing questions |
 
 The [catalogue](catalogue/methods.json) describes the inputs, outputs, supported
-tools and manual fallbacks. Try the [fictional lyric](examples/porch-light.txt)
-with the [worked example](examples/porch-light-walkthrough.md).
+tools and manual fallbacks. The five creative methods can be followed by hand
+or by an AI tool with permission to read the files and need no CLI. See the
+[creative examples](examples/creative-methods.md), or try the
+[fictional lyric](examples/porch-light.txt) with the
+[analysis walkthrough](examples/porch-light-walkthrough.md).
 
 ## Run the CLI
 

@@ -40,6 +40,80 @@
       "tool_ids": ["validate", "format"],
       "minimum_tool_version": "0.1.0",
       "fallback": "Clean the spacing and check the result line by line against the source."
+    },
+    {
+      "id": "draft-from-a-scene",
+      "title": "Draft from a scene",
+      "summary": "Start a verse from a place, sound and action.",
+      "categories": [
+        "drafting",
+        "scene"
+      ],
+      "input": "A specific moment, with a place, a sound and an action if known.",
+      "output": "A four-line verse and a possible chorus line.",
+      "method_path": "methods/draft-from-a-scene.md",
+      "example_path": "examples/creative-methods.md",
+      "tool_ids": [],
+      "fallback": "Choose a scene, draft four lines and try a separate spoken sentence as the chorus."
+    },
+    {
+      "id": "compare-hooks-for-one-listener",
+      "title": "Compare hooks for one listener",
+      "summary": "Compare a hook in the listener's voice with one spoken to them.",
+      "categories": [
+        "hooks",
+        "drafting"
+      ],
+      "input": "A listener, a moment and a feeling.",
+      "output": "Two short hooks and a recommendation.",
+      "method_path": "methods/compare-hooks-for-one-listener.md",
+      "example_path": "examples/creative-methods.md",
+      "tool_ids": [],
+      "fallback": "Write in the listener's voice, then address them directly and compare both hooks."
+    },
+    {
+      "id": "build-a-lyric-turn",
+      "title": "Build a lyric turn",
+      "summary": "Find the detail or action that changes what the speaker knows.",
+      "categories": [
+        "structure",
+        "drafting"
+      ],
+      "input": "A story moment before and after a discovery or decision.",
+      "output": "Two short verses and a possible line that carries the turn.",
+      "method_path": "methods/build-a-lyric-turn.md",
+      "example_path": "examples/creative-methods.md",
+      "tool_ids": [],
+      "fallback": "Draft around the moment of change and check whether it needs a line of its own."
+    },
+    {
+      "id": "place-music-in-a-scene",
+      "title": "Place music in a scene",
+      "summary": "Mark where music enters, where words begin and what needs room.",
+      "categories": [
+        "scene",
+        "arrangement"
+      ],
+      "input": "A scene description with any important dialogue or sound.",
+      "output": "A cue note and recommendation.",
+      "method_path": "methods/place-music-in-a-scene.md",
+      "example_path": "examples/creative-methods.md",
+      "tool_ids": [],
+      "fallback": "Use observable events to mark the entry, first vocal and exit, then compare a later entry."
+    },
+    {
+      "id": "revise-a-specific-line",
+      "title": "Revise a specific line",
+      "summary": "Offer two revisions that keep the speaker's voice and the line's job.",
+      "categories": [
+        "revision"
+      ],
+      "input": "A source line, its purpose and a detail the speaker might notice.",
+      "output": "Two possible replacements and a recommendation.",
+      "method_path": "methods/revise-a-specific-line.md",
+      "example_path": "examples/creative-methods.md",
+      "tool_ids": [],
+      "fallback": "Write one version around an observation and one that keeps a word from the original."
     }
   ]
 }
