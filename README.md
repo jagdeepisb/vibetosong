@@ -8,6 +8,10 @@ lyrics on your own machine.
 
 [Website exercises](https://vibe-to-song.web.app/toolkit/) · [Worked examples](examples/creative-methods.md) · [CLI guide](docs/cli.md)
 
+## Guided journeys
+
+Start with a [guided journey](docs/journeys.md) for an original song, personal gift, wedding, brand, lyric revision or film. Use the steps in order when helpful; skip any step whose output you already have.
+
 ## Write or revise
 
 | Start here | What you’ll finish with |

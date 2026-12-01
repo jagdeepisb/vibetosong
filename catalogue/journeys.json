@@ -1,0 +1,184 @@
+[
+  {
+    "id": "from-scratch",
+    "title": "Write a song from scratch",
+    "description": "Start with an everyday detail and turn it into a draft with a clear musical direction.",
+    "steps": [
+      [
+        "find-an-everyday-song",
+        "Find a small subject worth writing about."
+      ],
+      [
+        "choose-a-song-angle",
+        "Choose the perspective that makes the subject matter."
+      ],
+      [
+        "write-a-creative-brief",
+        "Set the listener, purpose and constraints."
+      ],
+      [
+        "choose-point-of-view",
+        "Choose who is speaking."
+      ],
+      [
+        "draft-from-a-scene",
+        "Draft a verse from specific details."
+      ],
+      [
+        "draft-a-chorus",
+        "Find the central thought."
+      ],
+      [
+        "plan-a-song-arrangement",
+        "Give the sections distinct musical roles."
+      ],
+      [
+        "check-lyric-perspective",
+        "Review the speaker’s continuity."
+      ]
+    ]
+  },
+  {
+    "id": "personal-gift",
+    "title": "Write a personal gift song",
+    "description": "Turn a real relationship into a lyric that sounds like it belongs to the recipient.",
+    "steps": [
+      [
+        "draft-from-a-scene",
+        "Capture a shared memory."
+      ],
+      [
+        "show-emotion-through-action",
+        "Find an action that carries the feeling."
+      ],
+      [
+        "compare-hooks-for-one-listener",
+        "Try a phrase in their voice and one addressed to them."
+      ],
+      [
+        "build-an-image-thread",
+        "Give a recurring image a changing meaning."
+      ],
+      [
+        "describe-vocal-delivery",
+        "Describe how the words should be sung."
+      ]
+    ]
+  },
+  {
+    "id": "wedding-song",
+    "title": "Write music for a wedding",
+    "description": "Connect the couple’s story to a moment in the ceremony, dance or film.",
+    "steps": [
+      [
+        "write-a-creative-brief",
+        "Name the moment and intended use."
+      ],
+      [
+        "draft-from-a-scene",
+        "Find a memory specific to the couple."
+      ],
+      [
+        "draft-a-chorus",
+        "Develop a memorable central phrase."
+      ],
+      [
+        "plan-tempo-and-energy",
+        "Consider movement, pace and energy."
+      ],
+      [
+        "place-music-in-a-scene",
+        "Identify where sound and vocals enter."
+      ]
+    ]
+  },
+  {
+    "id": "brand-song",
+    "title": "Develop a brand song",
+    "description": "Find a human story in the product experience without inventing product claims.",
+    "steps": [
+      [
+        "find-a-product-story",
+        "Separate verified facts from creative angles."
+      ],
+      [
+        "compare-hooks-for-one-listener",
+        "Decide whose voice the hook uses."
+      ],
+      [
+        "write-a-short-jingle",
+        "Draft a short campaign hook."
+      ],
+      [
+        "check-brand-claims-in-lyrics",
+        "Review explicit and implied claims."
+      ],
+      [
+        "write-a-production-brief",
+        "Specify channel, duration, arrangement and what to test."
+      ]
+    ]
+  },
+  {
+    "id": "revise-a-draft",
+    "title": "Review and revise existing lyrics",
+    "description": "Improve a draft while preserving the author’s voice and keeping changes traceable.",
+    "steps": [
+      [
+        "map-lyric-sections",
+        "Map what each section does."
+      ],
+      [
+        "check-lyric-perspective",
+        "Find unsupported shifts in voice."
+      ],
+      [
+        "read-for-repetition",
+        "Examine what changes around repeated lines."
+      ],
+      [
+        "revise-a-specific-line",
+        "Propose targeted edits."
+      ],
+      [
+        "read-a-lyric-aloud",
+        "Check phrasing and flag melody-dependent issues."
+      ],
+      [
+        "prepare-lyric-sheet",
+        "Prepare a clean sheet and unresolved questions."
+      ]
+    ]
+  },
+  {
+    "id": "film-music",
+    "title": "Plan music for a film or show",
+    "description": "Build a cue around dialogue, pictures, timing and the intended emotional residue.",
+    "steps": [
+      [
+        "place-music-in-a-scene",
+        "Choose where music enters and leaves."
+      ],
+      [
+        "protect-dialogue-in-a-cue",
+        "Protect important words and sound events."
+      ],
+      [
+        "describe-a-sound-palette",
+        "Describe vocal and instrumental textures."
+      ],
+      [
+        "plan-a-song-arrangement",
+        "Map the arrangement to the scene."
+      ],
+      [
+        "write-a-production-brief",
+        "Record constraints and production checks."
+      ],
+      [
+        "build-a-music-video-beat-map",
+        "Plan visual beats if a video is part of the project."
+      ]
+    ]
+  }
+]
