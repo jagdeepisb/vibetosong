@@ -1,6 +1,7 @@
 use serde_json::{Value, json};
 use std::{
     env,
+    ffi::{OsStr, OsString},
     fs::File,
     io::{self, Read},
     process::ExitCode,
@@ -15,29 +16,31 @@ const USAGE: &str = "vibetosong <parse|repetition|validate|format> [--input FILE
                      Use --style plain with format. The default input is stdin.";
 
 struct Args {
-    tool: String,
-    input: String,
+    input: OsString,
     required: Vec<String>,
 }
 
-fn options(tool: &str, mut args: impl Iterator<Item = String>) -> Result<Args, String> {
+fn options(tool: &str, mut args: impl Iterator<Item = OsString>) -> Result<Args, String> {
     if !matches!(tool, "parse" | "repetition" | "validate" | "format") {
         return Err(format!("Unknown command: {tool}. Run --help for usage."));
     }
     let mut input = None;
     let mut required = Vec::new();
     while let Some(flag) = args.next() {
+        let flag = flag.to_str().ok_or("Option names must be valid Unicode.")?;
         let mut read_value = || {
             args.next()
-                .filter(|v| !v.starts_with("--"))
+                .filter(|value| !value.to_str().is_some_and(|text| text.starts_with("--")))
                 .ok_or_else(|| format!("Missing value for {flag}."))
         };
-        match flag.as_str() {
+        match flag {
             "--input" if input.is_none() => input = Some(read_value()?),
             "--format" if tool != "format" && read_value()? == "json" => {}
             "--style" if tool == "format" && read_value()? == "plain" => {}
             "--require" if tool == "validate" => {
-                let label = read_value()?;
+                let label = read_value()?
+                    .into_string()
+                    .map_err(|_| "Section names must be valid Unicode.")?;
                 if label.trim().is_empty() || label.contains(['[', ']', '\n', '\r']) {
                     return Err("Use a section name such as Chorus, without brackets.".into());
                 }
@@ -47,13 +50,12 @@ fn options(tool: &str, mut args: impl Iterator<Item = String>) -> Result<Args, S
         }
     }
     Ok(Args {
-        tool: tool.into(),
         input: input.unwrap_or_else(|| "-".into()),
         required,
     })
 }
 
-fn read_lyric(input: &str) -> Result<String, String> {
+fn read_lyric(input: &OsStr) -> Result<String, String> {
     let reader: Box<dyn Read> = if input == "-" {
         Box::new(io::stdin().lock())
     } else {
@@ -97,13 +99,13 @@ fn envelope(
     })
 }
 
-fn run(tool: &str, args: impl Iterator<Item = String>) -> Result<ExitCode, String> {
+fn run(tool: &str, args: impl Iterator<Item = OsString>) -> Result<ExitCode, String> {
     let args = options(tool, args)?;
     let text = read_lyric(&args.input)?;
     let sections = parse(text.trim_start_matches('\u{feff}'));
     let notes = warnings(&sections);
 
-    let (result, valid) = match args.tool.as_str() {
+    let (result, valid) = match tool {
         "parse" => (json!({ "sections": sections }), true),
         "repetition" => (json!(repetition(&sections)), true),
         "validate" => {
@@ -128,12 +130,15 @@ fn run(tool: &str, args: impl Iterator<Item = String>) -> Result<ExitCode, Strin
 }
 
 fn main() -> ExitCode {
-    let mut args = env::args().skip(1);
+    let mut args = env::args_os().skip(1);
     let Some(tool) = args.next() else {
         println!("{USAGE}");
         return ExitCode::SUCCESS;
     };
-    match tool.as_str() {
+    let Some(tool) = tool.to_str() else {
+        return command_error("", "Command names must be valid Unicode.".into());
+    };
+    match tool {
         "--help" | "-h" => {
             println!("{USAGE}");
             ExitCode::SUCCESS
@@ -142,12 +147,14 @@ fn main() -> ExitCode {
             println!("vibetosong {VERSION}");
             ExitCode::SUCCESS
         }
-        _ => match run(&tool, args) {
+        _ => match run(tool, args) {
             Ok(code) => code,
-            Err(error) => {
-                println!("{}", envelope(&tool, "error", Value::Null, &[], &[error]));
-                ExitCode::from(2)
-            }
+            Err(error) => command_error(tool, error),
         },
     }
+}
+
+fn command_error(tool: &str, error: String) -> ExitCode {
+    println!("{}", envelope(tool, "error", Value::Null, &[], &[error]));
+    ExitCode::from(2)
 }

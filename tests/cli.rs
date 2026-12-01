@@ -110,3 +110,37 @@ fn empty_and_invalid_input_have_documented_results() {
             .contains("limit")
     );
 }
+
+#[cfg(unix)]
+#[test]
+fn native_file_paths_can_contain_non_utf8_bytes() {
+    use std::{ffi::OsString, fs, os::unix::ffi::OsStringExt};
+
+    let name = format!("vibetosong-{}-lyric-", std::process::id());
+    let mut bytes = name.into_bytes();
+    bytes.push(0xff);
+    let path = std::env::temp_dir().join(OsString::from_vec(bytes));
+    fs::OpenOptions::new()
+        .create_new(true)
+        .write(true)
+        .open(&path)
+        .unwrap()
+        .write_all(b"[Verse]\nKeep the porch light on.\n")
+        .unwrap();
+    let output = Command::new(env!("CARGO_BIN_EXE_vibetosong"))
+        .args(["parse", "--input"])
+        .arg(&path)
+        .output();
+    fs::remove_file(path).unwrap();
+    let output = output.unwrap();
+
+    assert!(output.status.success());
+    assert_eq!(result(&output)["results"]["sections"][0]["label"], "Verse");
+
+    let invalid_command = Command::new(env!("CARGO_BIN_EXE_vibetosong"))
+        .arg(OsString::from_vec(vec![0xff]))
+        .output()
+        .unwrap();
+    assert_eq!(invalid_command.status.code(), Some(2));
+    assert_eq!(result(&invalid_command)["status"], "error");
+}
