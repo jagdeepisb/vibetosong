@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tool", "tool_version", "schema_version", "status", "results", "warnings", "limitations", "errors"],
+  "properties": {
+    "tool": { "type": "string" },
+    "tool_version": { "type": "string" },
+    "schema_version": { "const": 1 },
+    "status": { "enum": ["ok", "invalid", "error"] },
+    "results": { "type": ["object", "null"] },
+    "warnings": { "$ref": "#/$defs/messages" },
+    "limitations": { "$ref": "#/$defs/messages" },
+    "errors": { "$ref": "#/$defs/messages" }
+  },
+  "$defs": {
+    "messages": { "type": "array", "items": { "type": "string" } }
+  }
+}

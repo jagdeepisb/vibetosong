@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "version": "0.1.0",
+  "methods": [
+    {
+      "id": "map-lyric-sections",
+      "title": "Map the sections of a lyric",
+      "summary": "Track what changes at each section and identify one transition to examine.",
+      "categories": ["structure", "revision"],
+      "input": "An existing lyric, with intended musical form if known.",
+      "output": "A source-linked section map and an optional proposed change.",
+      "method_path": "methods/map-lyric-sections.md",
+      "example_path": "examples/porch-light-walkthrough.md",
+      "tool_ids": ["parse"],
+      "minimum_tool_version": "0.1.0",
+      "fallback": "Number the lines and map the parts by hand."
+    },
+    {
+      "id": "read-for-repetition",
+      "title": "Read for repetition",
+      "summary": "Compare what the same line does in the passages where it returns.",
+      "categories": ["repetition", "revision"],
+      "input": "A draft with the repeated sections written out.",
+      "output": "A list of deliberate and questionable repeats and an optional alternative.",
+      "method_path": "methods/read-for-repetition.md",
+      "example_path": "examples/porch-light-walkthrough.md",
+      "tool_ids": ["repetition"],
+      "minimum_tool_version": "0.1.0",
+      "fallback": "Mark recurring lines and compare their surroundings by hand."
+    },
+    {
+      "id": "prepare-lyric-sheet",
+      "title": "Prepare a clean lyric sheet",
+      "summary": "Give collaborators a readable lyric sheet while preserving the author's words.",
+      "categories": ["formatting"],
+      "input": "An existing lyric and any approved section labels.",
+      "output": "A plain lyric sheet and separate unresolved editorial questions.",
+      "method_path": "methods/prepare-lyric-sheet.md",
+      "example_path": "examples/porch-light-walkthrough.md",
+      "tool_ids": ["validate", "format"],
+      "minimum_tool_version": "0.1.0",
+      "fallback": "Clean the spacing and check the result line by line against the source."
+    }
+  ]
+}
