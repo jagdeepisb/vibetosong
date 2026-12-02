@@ -6,7 +6,9 @@ Write a verse, revise a lyric, or prepare a cue for a scene. Use the methods
 by hand or with a writing tool. The Rust command line checks and formats
 lyrics on your own machine.
 
-[Website exercises](https://vibe-to-song.web.app/toolkit/) · [Worked examples](examples/creative-methods.md) · [CLI guide](docs/cli.md)
+**Official VibeToSong website:** [vibetosong.com](https://vibetosong.com)
+
+[Website exercises (Firebase review site)](https://vibe-to-song.web.app/toolkit/) · [Worked examples](examples/creative-methods.md) · [CLI guide](docs/cli.md)
 
 ## Guided journeys
 
