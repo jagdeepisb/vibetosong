@@ -8,7 +8,7 @@ lyrics on your own machine.
 
 **Official VibeToSong website:** [vibetosong.com](https://vibetosong.com)
 
-[Website exercises (Firebase review site)](https://vibe-to-song.web.app/toolkit/) · [Worked examples](examples/creative-methods.md) · [CLI guide](docs/cli.md)
+[Website exercises](https://vibetosong.com/toolkit/) · [Worked examples](examples/creative-methods.md) · [CLI guide](docs/cli.md)
 
 ## Guided journeys
 
